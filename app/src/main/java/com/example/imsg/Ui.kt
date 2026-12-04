@@ -125,4 +125,4 @@ fun ListScreen(tick: Int, isDefault: Boolean, onDefault: () -> Unit, onOpen: (Lo
                     Box(Modifier.width(14.dp), contentAlignment = Alignment.Center) {
                         if (c.unread) Box(Modifier.size(10.dp).clip(CircleShape).background(Blue))
                     }
-                    Avatar
+                                        Avatar(c.name, 48)
