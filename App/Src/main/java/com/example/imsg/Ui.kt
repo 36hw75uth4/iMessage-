@@ -129,7 +129,7 @@ fun ListScreen(tick: Int, isDefault: Boolean, onDefault: () -> Unit, onOpen: (Lo
                         Text(c.snippet, color = gray, fontSize = 15.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     }
                 }
-                HorizontalDivider(Modifier.padding(start = 86.dp), thickness = 0.5.dp, color = gray.copy(alpha = .3f))
+                Divider(Modifier.padding(start = 86.dp), thickness = 0.5.dp, color = gray.copy(alpha = .3f))
             }
         }
         GlassBar(Modifier.align(Alignment.TopCenter)) {
